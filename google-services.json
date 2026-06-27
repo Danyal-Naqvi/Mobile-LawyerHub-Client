@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "403092058300",
+    "project_id": "lawyer-client-81d8f",
+    "storage_bucket": "lawyer-client-81d8f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403092058300:android:a15e1f68a0ae1d2bc8a0b9",
+        "android_client_info": {
+          "package_name": "com.qubitkode.lawyerhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDC5vRiug2xCPk7ZxJ2STj7ghl5JkaR0Uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
